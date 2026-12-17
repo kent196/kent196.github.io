@@ -72,6 +72,7 @@ h1 { font-size: clamp(40px, 8vw, 72px); font-weight: 700; letter-spacing: -.01em
 section { display: grid; gap: 24px; }
 section > h2 { font-size: 26px; font-weight: 700; display: flex; align-items: baseline; gap: 14px; }
 section > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.exp-note { margin: 0; color: var(--muted); font-style: italic; font-size: 15px; }
 
 /* jobs */
 .job { display: grid; grid-template-columns: 150px 1fr; gap: 8px 32px; }
@@ -128,11 +129,32 @@ footer { font: 13px/1.5 var(--mono); color: var(--muted); }
     <div class="stat"><b>10M+</b><small>combined downloads at Pentoro Studio</small></div>
     <div class="stat"><b>60 FPS</b><small>stable, after draw-call and texture work</small></div>
     <div class="stat"><b>13→20%</b><small>Day-1 retention on Sudoku Premier</small></div>
-    <div class="stat"><b>6</b><small>titles shipped and maintained on Google Play</small></div>
+    <div class="stat"><b>7</b><small>titles shipped and maintained on Google Play</small></div>
   </div>
 
   <section>
     <h2>Experience</h2>
+    <p class="exp-note">All titles below are published on Google Play and are not released in Vietnam.</p>
+
+    <div class="job">
+      <div class="when">Sep 2026 –<br>Dec 2026</div>
+      <div class="job-body">
+        <h3>Freelance Unity Developer</h3>
+        <div class="where">Freelance · Ho Chi Minh City</div>
+        <p>Contract Unity work on Piano Tap, a music/rhythm tap game on Google Play — song-content management, real-time multiplayer, and client-side performance.</p>
+        <div class="games">
+          <article class="game">
+            <header><h4>Piano Tap</h4><a href="https://play.google.com/store/apps/details?id=com.ahh.magic.piano.musicgame.tiles" target="_blank" rel="noopener">Google Play ↗</a></header>
+            <ul>
+              <li>Built an <strong>AssetBundle</strong> pipeline for song management — dynamic loading and updates of track content</li>
+              <li>Implemented real-time <strong>PvP</strong> sessions with <strong>Photon</strong></li>
+              <li>Cut UI draw calls to improve rendering and responsiveness</li>
+              <li>Profiled and tuned runtime gameplay with the <strong>Unity Profiler</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
 
     <div class="job">
       <div class="when">Aug 2025 –<br>Present</div>
